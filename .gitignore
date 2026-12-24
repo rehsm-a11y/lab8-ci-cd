@@ -1,0 +1,17 @@
+# Результаты сборки .NET
+bin/
+obj/
+TestResults/
+*.trx
+
+# Файлы Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+
+# Прочее
+*.log
+.DS_Store
+Thumbs.db
