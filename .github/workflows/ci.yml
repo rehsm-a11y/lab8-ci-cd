@@ -1,4 +1,4 @@
-name: CI/CD — сборка и тестирование
+﻿name: CI/CD — сборка и тестирование
 
 on:
   push:
@@ -17,10 +17,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Получение кода репозитория
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Установка .NET SDK 10.0
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
 
@@ -37,10 +37,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Получение кода репозитория
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Установка .NET SDK 10.0
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
 
@@ -61,7 +61,7 @@ jobs:
 
       - name: Сохранение результатов тестов
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-results
           path: TestResults/
