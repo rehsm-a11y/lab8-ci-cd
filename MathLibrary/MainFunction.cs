@@ -12,7 +12,7 @@ namespace MathLibrary
             }
             else
             {
-                return MyMath.Exp(-2 * x) * MyMath.Ln(x * x + 1) - MyMath.Sqrt(x);
+                return MyMath.Exp(-2 * x) * MyMath.Ln(x * x - 1) - MyMath.Sqrt(x);
             }
         }
     }
